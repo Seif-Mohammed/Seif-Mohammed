@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:0077B6&height=200&section=header&text=Seif%20Mohammed&fontSize=52&fontColor=ffffff&fontAlignY=38" width="100%" alt="Seif Mohammed" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00B4D8&center=true&vCenter=true&width=600&lines=Industrial+Software+Engineer;Machine+Vision+%26+AI;Industrial+Automation" alt="Industrial Software Engineer | Machine Vision | AI | Industrial Automation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00B4D8&center=true&vCenter=true&width=600&lines=Industrial+Solutions+Specialist;Machine+Vision+%26+AI;Industrial+Automation" alt="Industrial Solutions Specialist | Machine Vision | AI | Industrial Automation" />
 
 **Bridging software, intelligence, and industrial machines.**
 
@@ -16,7 +16,7 @@
 
 ## 👋 About Me
 
-I'm an **Industrial Software Engineer at Manex Systems**, focused on developing intelligent software solutions for industrial applications.
+I'm an **Industrial Solutions Specialist**, focused on developing intelligent software solutions for industrial applications.
 
 I work at the intersection of **software engineering, machine vision, AI, and industrial automation**, building systems that connect cameras, PLCs, sensors, databases, and production equipment.
 
@@ -29,6 +29,8 @@ flowchart LR
     C --> D[🖥️ Operator Interfaces]
     C --> E[(🗄️ Databases)]
 ```
+
+🧰 I also create **LabVIEW libraries** for communication with **GigE cameras** and for **FINS/UDP** connections.
 
 ## 🛠️ What I Work On
 
@@ -69,12 +71,15 @@ flowchart LR
 ![Flutter](https://img.shields.io/badge/Flutter-023E8A?style=flat-square)
 ![C++ DLLs](https://img.shields.io/badge/C%2B%2B_DLLs-023E8A?style=flat-square)
 ![API Integration](https://img.shields.io/badge/API_Integration-023E8A?style=flat-square)
+![LabVIEW Libraries](https://img.shields.io/badge/LabVIEW_Libraries-023E8A?style=flat-square)
 
 **Automation & Communication**<br/>
 ![PLCs](https://img.shields.io/badge/PLCs-005F73?style=flat-square)
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-005F73?style=flat-square)
 ![Modbus](https://img.shields.io/badge/Modbus-005F73?style=flat-square)
 ![FINS/TCP](https://img.shields.io/badge/FINS%2FTCP-005F73?style=flat-square)
+![FINS/UDP](https://img.shields.io/badge/FINS%2FUDP-005F73?style=flat-square)
+![GigE Cameras](https://img.shields.io/badge/GigE_Cameras-005F73?style=flat-square)
 ![Serial](https://img.shields.io/badge/Serial-005F73?style=flat-square)
 ![RS-485](https://img.shields.io/badge/RS--485-005F73?style=flat-square)
 
@@ -113,6 +118,8 @@ flowchart LR
 
 - Industrial checkweigher management software
 - LabVIEW-based machine interfaces and hardware integration
+- Custom LabVIEW libraries for GigE camera communication
+- Custom LabVIEW libraries for FINS/UDP connections
 - PLC-controlled machine sequences and camera triggering
 - Database-driven production monitoring and data logging
 
